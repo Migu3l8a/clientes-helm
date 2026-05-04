@@ -1,0 +1,10 @@
+replicaCount: 1
+
+image:
+  backend: migu3l8a/clientes-back:latest
+  frontend: migu3l8a/clientes-front:latest
+  mysql: mysql:8.0
+
+service:
+  port_back: 3000
+  port_front: 80
